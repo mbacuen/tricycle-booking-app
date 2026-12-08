@@ -20,6 +20,14 @@ All versions are listed on the [Releases](https://github.com/mbacuen/tricycle-bo
 
 Requires Android 7.0 or newer. Location permission is needed for the map and ride tracking.
 
+## Creating an account
+
+1. Open the app and choose **Passenger** or **Driver**, then fill in the form.
+2. Tap **CREATE ACCOUNT**. A 6-digit code is sent by text message to your mobile number.
+3. Enter the code and tap **VERIFY & CREATE ACCOUNT**.
+
+The code works for 5 minutes. If it doesn't arrive, tap **RESEND CODE** after 60 seconds. Creating an account needs version 1.10 or newer.
+
 ## Updating
 
 Download and install the latest APK over the old one. Your account stays on the server, so nothing is lost.
