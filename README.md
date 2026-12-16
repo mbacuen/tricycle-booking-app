@@ -9,7 +9,7 @@ Website: **[mytoda.com](https://mytoda.com)**
 
 ## Download
 
-**[Download TricycleBooking.apk](https://github.com/mbacuen/tricycle-booking-app/releases/latest/download/TricycleBooking.apk)** (latest version)
+**[Download MyTODA.apk](https://github.com/mbacuen/tricycle-booking-app/releases/latest/download/MyTODA.apk)** (latest version)
 
 All versions are listed on the [Releases](https://github.com/mbacuen/tricycle-booking-app/releases) page.
 
