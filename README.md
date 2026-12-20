@@ -18,7 +18,7 @@ All versions are listed on the [Releases](https://github.com/mbacuen/tricycle-bo
 1. Open the download link on your Android phone.
 2. When the download finishes, tap the file to open it.
 3. If Android asks, allow your browser to **install unknown apps**.
-4. Tap **Install**, then open **TricycleBooking**.
+4. Tap **Install**, then open **MyTODA**.
 
 Requires Android 7.0 or newer. Location permission is needed for the map and ride tracking.
 
